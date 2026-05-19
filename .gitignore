@@ -1,0 +1,37 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+---
+
+## 🚀 Ready to Push Safely?
+
+Since this project uses Vite, running `npm install` generates a massive `node_modules` folder, and your OS auto-generates hidden system markers like `.DS_Store`. Your project already has a `.gitignore` showing in your VS Code sidebar, but let's make sure it contains these essential lines before you push:
+
+```text
+node_modules/
+.DS_Store
+dist/
+dist-ssr/
+*.local
